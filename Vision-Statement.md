@@ -1,4 +1,4 @@
-**Vision of KU Polls Application**
+# Vision of KU Polls Application
 ScheduleTopicsProjectsAbout
 A Vision Statement is an important part of a project. There is lots of advice on the Internet for how to write a Vision Statement and what it should contain – and the advise varies a lot.
 
@@ -16,7 +16,7 @@ Google Forms is clumsy and a returning visitor cannot see his previously submitt
 
 SurveyMonkey has limits on free forms, including the number of survey items and number of responses.
 
-**#Vision**
+**Vision**
 For the KU community who want to conduct surveys and polls open to the community, and who may wish to specify starting/ending dates for the survey or poll, our product is an easy to use web application that provides ability to submit a choice on poll items, and view or modify one’s choice any time during the polling period.
 
 Our product has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.
