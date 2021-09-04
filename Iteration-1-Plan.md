@@ -2,6 +2,8 @@
 Create a website for polls. where people can come and use polls for various purposes. Users can vote on the options in the polls they participate in. People can access the results once the voting time expires.
 
 
+
+
 # Features
 1. Users can see the list of activated polls.
 2. Users can see the options in the poll.
