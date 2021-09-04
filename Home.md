@@ -4,4 +4,4 @@ Welcome to the ku-polls wiki!
 
 2.  [[Requirements]]
 
-3.  [[Iteration1 Plan]]
+3.  [[Iteration 1 Plan]]
