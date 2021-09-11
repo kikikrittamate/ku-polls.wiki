@@ -1,7 +1,9 @@
 Welcome to the ku-polls wiki!
 
-1.  [[Vision Statement]]
+*  [[Vision Statement]]
 
-2.  [[Requirements]]
+*  [[Requirements]]
 
-3.  [[Iteration 1 Plan]]
+*  [[Iteration 1 Plan]]
+
+*  [[Iteration 2 Plan]]
